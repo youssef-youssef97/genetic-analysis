@@ -1,0 +1,42 @@
+Sex Classification Summary
+==========================
+
+XY: 1036 (48.30%)
+XX: 1089 (50.77%)
+Ambiguous: 20 (0.93%)
+
+
+X Homozygosity Rate Statistics
+==============================
+count    2145.000000
+mean        0.888777
+std         0.102620
+min         0.697558
+10%         0.759798
+25%         0.794649
+50%         0.835434
+75%         0.991236
+90%         0.991668
+max         0.999886
+Name: X_HOM_RATE, dtype: float64
+
+Y Call Rate Statistics
+======================
+count    2145.000000
+mean        0.482213
+std         0.495654
+min         0.000000
+10%         0.000000
+25%         0.000000
+50%         0.000000
+75%         0.994553
+90%         0.997821
+max         1.000000
+Name: Y_CALL_RATE, dtype: float64
+
+Classification by Original Recorded Sex
+========================================
+CLASSIFICATION  Ambiguous    XX    XY
+SEX                                  
+1                       9     0  1036
+2                      11  1089     0

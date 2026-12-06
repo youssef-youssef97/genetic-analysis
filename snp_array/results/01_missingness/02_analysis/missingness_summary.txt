@@ -1,0 +1,228 @@
+
+Auto Samples - F_MISS
+========================================
+count    2145.000000
+mean        0.021244
+std         0.026422
+min         0.011630
+10%         0.012640
+25%         0.013190
+50%         0.014000
+75%         0.015210
+95%         0.118400
+99%         0.121856
+max         0.130000
+Name: F_MISS, dtype: float64
+Percentage of records beyond 0.01: 100.00%
+Percentage of records beyond 0.02: 7.27%
+Percentage of records beyond 0.05: 6.67%
+
+
+Auto Samples - CALL_RATE
+========================================
+count    2145.000000
+mean        0.978756
+std         0.026422
+min         0.870000
+10%         0.982432
+25%         0.984790
+50%         0.986000
+75%         0.986810
+95%         0.987560
+99%         0.987950
+max         0.988370
+Name: CALL_RATE, dtype: float64
+Percentage of records beyond 0.99: 100.00%
+Percentage of records beyond 0.98: 7.27%
+Percentage of records beyond 0.95: 6.67%
+
+
+Auto SNPs - F_MISS
+========================================
+count    2.401235e+06
+mean     2.124413e-02
+std      9.780615e-02
+min      0.000000e+00
+10%      0.000000e+00
+25%      4.662000e-04
+50%      1.399000e-03
+75%      5.128000e-03
+95%      6.900000e-02
+99%      9.333000e-01
+max      9.953000e-01
+Name: F_MISS, dtype: float64
+Percentage of records beyond 0.01: 18.21%
+Percentage of records beyond 0.02: 14.87%
+Percentage of records beyond 0.05: 13.12%
+
+
+Auto SNPs - CALL_RATE
+========================================
+count    2.401235e+06
+mean     9.787559e-01
+std      9.780615e-02
+min      4.700000e-03
+10%      9.328700e-01
+25%      9.948720e-01
+50%      9.986010e-01
+75%      9.995338e-01
+95%      1.000000e+00
+99%      1.000000e+00
+max      1.000000e+00
+Name: CALL_RATE, dtype: float64
+Percentage of records beyond 0.99: 18.21%
+Percentage of records beyond 0.98: 14.87%
+Percentage of records beyond 0.95: 13.12%
+
+
+X Samples - F_MISS
+========================================
+count    2145.000000
+mean        0.026042
+std         0.029544
+min         0.013190
+10%         0.014378
+25%         0.015170
+50%         0.016930
+75%         0.019720
+95%         0.120380
+99%         0.144080
+max         0.235700
+Name: F_MISS, dtype: float64
+Percentage of records beyond 0.01: 100.00%
+Percentage of records beyond 0.02: 24.15%
+Percentage of records beyond 0.05: 7.37%
+
+
+X Samples - CALL_RATE
+========================================
+count    2145.000000
+mean        0.973958
+std         0.029544
+min         0.764300
+10%         0.967478
+25%         0.980280
+50%         0.983070
+75%         0.984830
+95%         0.985930
+99%         0.986371
+max         0.986810
+Name: CALL_RATE, dtype: float64
+Percentage of records beyond 0.99: 100.00%
+Percentage of records beyond 0.98: 24.15%
+Percentage of records beyond 0.95: 7.37%
+
+
+X SNPs - F_MISS
+========================================
+count    53452.000000
+mean         0.026042
+std          0.104825
+min          0.000000
+10%          0.000466
+25%          0.001399
+50%          0.003263
+75%          0.010720
+95%          0.072260
+99%          0.933300
+max          0.965500
+Name: F_MISS, dtype: float64
+Percentage of records beyond 0.01: 25.81%
+Percentage of records beyond 0.02: 18.60%
+Percentage of records beyond 0.05: 14.15%
+
+
+X SNPs - CALL_RATE
+========================================
+count    53452.000000
+mean         0.973958
+std          0.104825
+min          0.034500
+10%          0.932400
+25%          0.989280
+50%          0.996737
+75%          0.998601
+95%          0.999534
+99%          1.000000
+max          1.000000
+Name: CALL_RATE, dtype: float64
+Percentage of records beyond 0.99: 25.81%
+Percentage of records beyond 0.98: 18.60%
+Percentage of records beyond 0.95: 14.15%
+
+
+Y Samples - F_MISS
+========================================
+count    1045.000000
+mean        0.163706
+std         0.068738
+min         0.131100
+10%         0.135500
+25%         0.138000
+50%         0.143900
+75%         0.153300
+95%         0.383900
+99%         0.392580
+max         0.892600
+Name: F_MISS, dtype: float64
+Percentage of records beyond 0.01: 48.72%
+Percentage of records beyond 0.02: 48.72%
+Percentage of records beyond 0.05: 48.72%
+
+
+Y Samples - CALL_RATE
+========================================
+count    1045.000000
+mean        0.836294
+std         0.068738
+min         0.107400
+10%         0.832000
+25%         0.846700
+50%         0.856100
+75%         0.862000
+95%         0.865900
+99%         0.867400
+max         0.868900
+Name: CALL_RATE, dtype: float64
+Percentage of records beyond 0.99: 48.72%
+Percentage of records beyond 0.98: 48.72%
+Percentage of records beyond 0.95: 48.72%
+
+
+Y SNPs - F_MISS
+========================================
+count    2029.000000
+mean        0.163710
+std         0.302842
+min         0.000000
+10%         0.003828
+25%         0.006699
+50%         0.067940
+75%         0.082300
+95%         0.934000
+99%         0.938800
+max         0.976100
+Name: F_MISS, dtype: float64
+Percentage of records beyond 0.01: 69.30%
+Percentage of records beyond 0.02: 61.46%
+Percentage of records beyond 0.05: 54.76%
+
+
+Y SNPs - CALL_RATE
+========================================
+count    2029.000000
+mean        0.836290
+std         0.302842
+min         0.023900
+10%         0.066000
+25%         0.917700
+50%         0.932060
+75%         0.993301
+95%         0.997129
+99%         0.998086
+max         1.000000
+Name: CALL_RATE, dtype: float64
+Percentage of records beyond 0.99: 69.30%
+Percentage of records beyond 0.98: 61.46%
+Percentage of records beyond 0.95: 54.76%
+

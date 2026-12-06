@@ -1,0 +1,21 @@
+IID,SEX,X_HOM_RATE,Y_CALL_RATE,AMBIGUITY_REASON
+HG00154,2,0.9571001259445844,0.0,Female: Excessive X homozygosity
+HG00246,1,0.9987671172559552,0.6329,Male: Reduced Y call rate
+HG00361,2,0.9997235138871434,0.0,Female: Excessive X homozygosity
+HG01366,2,0.9500634664204939,0.0,Female: Excessive X homozygosity
+HG01683,1,0.7952302450818771,0.91503,Male: Female-like X homozygosity
+HG01967,1,0.9922083111347896,0.8192,Male: Reduced Y call rate
+HG01982,1,0.9916991545840816,0.8257,Male: Reduced Y call rate
+HG01984,1,0.9917996842659182,0.8279,Male: Reduced Y call rate
+HG02053,1,0.9955292919903503,0.8039000000000001,Male: Reduced Y call rate
+NA07348,2,0.9992450624649928,0.0,Female: Excessive X homozygosity
+NA10854,2,0.9998857769452186,0.0,Female: Excessive X homozygosity
+NA12413,1,0.9996058768146089,0.17859999999999998,Male: Reduced Y call rate
+NA12865,2,0.9995057512580877,0.0,Female: Excessive X homozygosity
+NA19176,2,0.999559481068699,0.0,Female: Excessive X homozygosity
+NA19226,1,0.9996472274280674,0.1765,Male: Reduced Y call rate
+NA19332,2,0.9996716502856643,0.0,Female: Excessive X homozygosity
+NA20506,2,0.9996658572987904,0.0,Female: Excessive X homozygosity
+NA20530,2,0.9996133639609726,0.0,Female: Excessive X homozygosity
+NA20533,2,0.999287166354252,0.0,Female: Excessive X homozygosity
+NA20754,1,0.9964007461867661,0.7429,Male: Reduced Y call rate
