@@ -1,0 +1,32 @@
+PLINK v2.0.0-b.1.4LM 64-bit Intel (7 Nov 2026)      cog-genomics.org/plink/2.0/
+(C) 2005-2026 S Purcell, C Chang, B Demaille      GNU General Public License v3
+Logging to /home/youssef/Project/genetic-analysis/results/QC/sample_level/autosomal_pruned.log.
+Options in effect:
+  --indep-pairwise 200 50 0.1
+  --maf 0.01
+  --max-alleles 2
+  --out /home/youssef/Project/genetic-analysis/results/QC/sample_level/autosomal_pruned
+  --pfile /home/youssef/Project/genetic-analysis/data/raw/chromosomes/plink/autosomes/autosomes
+  --snps-only just-acgt
+
+Start time: Tue Nov 10 16:05:50 2026
+515625 MiB RAM detected, ~506374 available; reserving 257812 MiB for main
+workspace.
+Using up to 96 threads (change this with --threads).
+2504 samples (0 females, 0 males, 2504 ambiguous; 2504 founders) loaded from
+/home/youssef/Project/genetic-analysis/data/raw/chromosomes/plink/autosomes/autosomes.psam.
+81271727 variants in
+/home/youssef/Project/genetic-analysis/data/raw/chromosomes/plink/autosomes/autosomes.pvar;
+3453386 excluded by --max-alleles + --snps-only, 77818341 remaining.
+Note: No phenotype data present.
+Calculating allele frequencies... 0%1%2%3%4%5%6%7%8%9%10%11%12%13%14%15%16%17%18%19%20%21%22%23%24%25%26%27%28%29%30%31%32%33%34%35%36%37%38%39%40%41%42%43%44%45%46%47%48%49%50%51%52%53%54%55%56%57%58%59%60%61%62%63%64%65%66%67%68%69%70%71%72%73%74%75%76%77%78%79%80%81%82%83%84%85%86%87%88%89%90%91%92%93%94%95%96%97%98%99%done.
+65760992 variants removed due to allele frequency threshold(s)
+(--maf/--max-maf/--mac/--max-mac).
+12057349 variants remaining after main filters.
+--indep-pairwise (13 compute threads): 0%6%13%19%26%32%39%45%52%58%65%71%78%84%91%97%11354910/12057349 variants removed.
+Writing...Variant lists written to
+/home/youssef/Project/genetic-analysis/results/QC/sample_level/autosomal_pruned.prune.in
+and
+/home/youssef/Project/genetic-analysis/results/QC/sample_level/autosomal_pruned.prune.out
+.
+End time: Tue Nov 10 16:07:03 2026

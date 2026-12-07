@@ -1,0 +1,31 @@
+PLINK v2.0.0-b.1.4LM 64-bit Intel (7 Nov 2026)
+Options in effect:
+  --bfile snp_array/results/QC/SexCheck/sex_check_filtered
+  --check-sex
+
+Hostname: nrl
+Working directory: /home/youssef/Project/genetic-analysis
+Start time: Thu Nov 19 15:52:13 2026
+
+Warning: No --check-sex thresholds specified. Setting min-male-xf=1 and
+max-female-yrate=0; if you aren't just sanity-checking pre-cleaned data, you
+should look at the distributions of xf and yrate in the .checksex output file,
+and then rerun --check-sex with data-derived thresholds.
+Random number seed: 1795083733
+515625 MiB RAM detected, ~506034 available; reserving 257812 MiB for main
+workspace.
+Using up to 96 threads (change this with --threads).
+2145 samples (1100 females, 1045 males; 2145 founders) loaded from
+snp_array/results/QC/SexCheck/sex_check_filtered.fam.
+48263 variants loaded from
+snp_array/results/QC/SexCheck/sex_check_filtered.bim.
+Note: No phenotype data present.
+Calculating allele frequencies... done.
+--check-sex chrX: done.
+Warning: 6 variants skipped because they were monomorphic. You may want to use
+--read-freq to provide more accurate allele frequency estimates.
+--check-sex: Calculating chrY valid genotype call rates... done.
+--check-sex: 45941 chrX variants and 918 variants scanned, 2145 problems
+detected. Report written to plink2.sexcheck .
+
+End time: Thu Nov 19 15:52:13 2026

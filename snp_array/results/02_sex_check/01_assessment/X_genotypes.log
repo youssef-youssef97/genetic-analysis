@@ -1,0 +1,29 @@
+PLINK v1.90b7.2 64-bit (11 Dec 2023)
+Options in effect:
+  --allow-extra-chr
+  --bfile snp_array/results/02_sex_check/01_assessment/XY_filtered_merged
+  --chr X
+  --out snp_array/results/02_sex_check/01_assessment/X_genotypes
+  --recode A
+
+Hostname: nrl
+Working directory: /home/youssef/Project/genetic-qc
+Start time: Sun Dec  6 18:09:21 2026
+
+Random number seed: 1796560761
+515625 MB RAM detected; reserving 257812 MB for main workspace.
+45886 out of 46804 variants loaded from .bim file.
+2145 people (1045 males, 1100 females) loaded from .fam.
+Using 1 thread (no multithreaded calculations invoked).
+Before main variant filters, 2145 founders and 0 nonfounders present.
+Calculating allele frequencies... done.
+Warning: 423827 het. haploid genotypes present (see
+snp_array/results/02_sex_check/01_assessment/X_genotypes.hh ); many commands
+treat these as missing.
+Total genotyping rate is 0.99478.
+45886 variants and 2145 people pass filters and QC.
+Note: No phenotypes present.
+--recode A to snp_array/results/02_sex_check/01_assessment/X_genotypes.raw ...
+done.
+
+End time: Sun Dec  6 18:09:21 2026

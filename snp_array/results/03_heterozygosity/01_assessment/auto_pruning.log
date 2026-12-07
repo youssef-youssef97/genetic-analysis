@@ -1,0 +1,48 @@
+PLINK v1.90b7.2 64-bit (11 Dec 2023)
+Options in effect:
+  --bfile snp_array/results/01_missingness/03_filtering/auto_filtered_data
+  --indep-pairwise 50 5 0.2
+  --out snp_array/results/03_heterozygosity/02_assessment/auto_pruning
+
+Hostname: nrl
+Working directory: /home/youssef/Project/genetic-qc
+Start time: Sun Dec  6 23:00:42 2026
+
+Random number seed: 1796578242
+515625 MB RAM detected; reserving 257812 MB for main workspace.
+2086308 variants loaded from .bim file.
+2145 people (1045 males, 1100 females) loaded from .fam.
+Using 1 thread (no multithreaded calculations invoked).
+Before main variant filters, 2145 founders and 0 nonfounders present.
+Calculating allele frequencies... done.
+Total genotyping rate is 0.997177.
+2086308 variants and 2145 people pass filters and QC.
+Note: No phenotypes present.
+Pruned 118443 variants from chromosome 1, leaving 47060.
+Pruned 126516 variants from chromosome 2, leaving 48551.
+Pruned 106442 variants from chromosome 3, leaving 40752.
+Pruned 99858 variants from chromosome 4, leaving 38071.
+Pruned 94283 variants from chromosome 5, leaving 36867.
+Pruned 95026 variants from chromosome 6, leaving 36131.
+Pruned 83735 variants from chromosome 7, leaving 32496.
+Pruned 82474 variants from chromosome 8, leaving 31268.
+Pruned 67738 variants from chromosome 9, leaving 26324.
+Pruned 78049 variants from chromosome 10, leaving 30074.
+Pruned 75470 variants from chromosome 11, leaving 29230.
+Pruned 72552 variants from chromosome 12, leaving 28487.
+Pruned 54645 variants from chromosome 13, leaving 20844.
+Pruned 49913 variants from chromosome 14, leaving 19600.
+Pruned 47030 variants from chromosome 15, leaving 18361.
+Pruned 50306 variants from chromosome 16, leaving 19822.
+Pruned 42806 variants from chromosome 17, leaving 17719.
+Pruned 44894 variants from chromosome 18, leaving 17806.
+Pruned 31027 variants from chromosome 19, leaving 13196.
+Pruned 37155 variants from chromosome 20, leaving 14820.
+Pruned 21075 variants from chromosome 21, leaving 8186.
+Pruned 22844 variants from chromosome 22, leaving 8362.
+Pruning complete.  1502281 of 2086308 variants removed.
+Marker lists written to
+snp_array/results/03_heterozygosity/02_assessment/auto_pruning.prune.in and
+snp_array/results/03_heterozygosity/02_assessment/auto_pruning.prune.out .
+
+End time: Sun Dec  6 23:00:49 2026

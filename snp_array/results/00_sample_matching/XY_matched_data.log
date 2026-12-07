@@ -1,0 +1,37 @@
+PLINK v1.90b7.2 64-bit (11 Dec 2023)
+Options in effect:
+  --allow-extra-chr
+  --bfile snp_array/data/omni_XY
+  --keep snp_array/metadata/matched_ids.txt
+  --make-bed
+  --out snp_array/results/00_sample_matching/XY_matched_data
+  --update-sex snp_array/metadata/sex_update.txt
+
+Hostname: nrl
+Working directory: /home/youssef/Project/genetic-qc
+Start time: Sun Dec  6 11:37:37 2026
+
+Random number seed: 1796537257
+515625 MB RAM detected; reserving 257812 MB for main workspace.
+57220 variants loaded from .bim file.
+2318 people (0 males, 0 females, 2318 ambiguous) loaded from .fam.
+Ambiguous sex IDs written to
+snp_array/results/00_sample_matching/XY_matched_data.nosex .
+--update-sex: 2145 people updated, 1057 IDs not present.
+--keep: 2145 people remaining.
+Using 1 thread (no multithreaded calculations invoked).
+Before main variant filters, 2145 founders and 0 nonfounders present.
+Calculating allele frequencies... done.
+Warning: 905343 het. haploid genotypes present (see
+snp_array/results/00_sample_matching/XY_matched_data.hh ); many commands treat
+these as missing.
+Warning: Nonmissing nonmale Y chromosome genotype(s) present; many commands
+treat these as missing.
+Total genotyping rate in remaining samples is 0.968815.
+57220 variants and 2145 people pass filters and QC.
+Note: No phenotypes present.
+--make-bed to snp_array/results/00_sample_matching/XY_matched_data.bed +
+snp_array/results/00_sample_matching/XY_matched_data.bim +
+snp_array/results/00_sample_matching/XY_matched_data.fam ... done.
+
+End time: Sun Dec  6 11:37:37 2026

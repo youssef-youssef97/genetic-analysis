@@ -1,0 +1,30 @@
+PLINK v2.0.0-b.1.4LM 64-bit Intel (7 Nov 2026)
+Options in effect:
+  --extract /home/youssef/Project/genetic-analysis/results/QC/sample_level/autosomal_pruned.prune.in
+  --make-king-table
+  --out /home/youssef/Project/genetic-analysis/results/QC/sample_level/king_relatedness
+  --pfile /home/youssef/Project/genetic-analysis/data/raw/chromosomes/plink/autosomes/autosomes
+
+Hostname: nrl
+Working directory: /home/youssef/Project/genetic-analysis
+Start time: Tue Nov 10 16:08:05 2026
+
+Random number seed: 1794307085
+515625 MiB RAM detected, ~506579 available; reserving 257812 MiB for main
+workspace.
+Using up to 96 threads (change this with --threads).
+2504 samples (0 females, 0 males, 2504 ambiguous; 2504 founders) loaded from
+/home/youssef/Project/genetic-analysis/data/raw/chromosomes/plink/autosomes/autosomes.psam.
+81271727 variants loaded from
+/home/youssef/Project/genetic-analysis/data/raw/chromosomes/plink/autosomes/autosomes.pvar.
+Note: No phenotype data present.
+--extract: 702439 variants remaining.
+702439 variants remaining after main filters.
+--make-king-table pass 1/1: Scanning for rare variants... done.
+283050 variants handled by initial scan (419389 remaining).
+--make-king-table: 702439 variants processed.
+Results written to
+/home/youssef/Project/genetic-analysis/results/QC/sample_level/king_relatedness.kin0
+.
+
+End time: Tue Nov 10 16:12:06 2026

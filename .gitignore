@@ -39,7 +39,6 @@ venv/
 *.psam.zst
 
 # PLINK auxiliary and temporary files
-*.log
 *.nosex
 *.hh
 *.frq

@@ -1,0 +1,29 @@
+PLINK v2.0.0-b.1.4LM 64-bit Intel (7 Nov 2026)
+Options in effect:
+  --check-sex max-female-xf=0.2 min-male-xf=0.8
+  --out /home/youssef/Project/genetic-analysis/results/QC/sample_level/sex_check
+  --pfile /home/youssef/Project/genetic-analysis/data/raw/chromosomes/plink/chrX
+
+Hostname: nrl
+Working directory: /home/youssef/Project/genetic-analysis
+Start time: Tue Nov 10 16:12:11 2026
+
+Random number seed: 1794307331
+515625 MiB RAM detected, ~505969 available; reserving 257812 MiB for main
+workspace.
+Using up to 96 threads (change this with --threads).
+2504 samples (1271 females, 1233 males; 2504 founders) loaded from
+/home/youssef/Project/genetic-analysis/data/raw/chromosomes/plink/chrX.psam.
+3468093 variants loaded from
+/home/youssef/Project/genetic-analysis/data/raw/chromosomes/plink/chrX.pvar.
+Note: No phenotype data present.
+Calculating allele frequencies... done.
+--check-sex chrX: done.
+Warning: 13788 variants skipped because they were monomorphic. You may want to
+use --read-freq to provide more accurate allele frequency estimates.
+--check-sex: 3357529 chrX variants scanned, 719 problems detected. Report
+written to
+/home/youssef/Project/genetic-analysis/results/QC/sample_level/sex_check.sexcheck
+.
+
+End time: Tue Nov 10 16:12:16 2026

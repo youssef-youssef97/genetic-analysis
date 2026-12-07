@@ -1,0 +1,48 @@
+PLINK v1.90b7.2 64-bit (11 Dec 2023)
+Options in effect:
+  --allow-extra-chr
+  --bfile snp_array/results/01_missingness/03_filtering/X_filtered_data
+  --bmerge snp_array/results/01_missingness/03_filtering/Y_filtered_data
+  --make-bed
+  --out snp_array/results/02_sex_check/01_assessment/XY_filtered_merged
+
+Hostname: nrl
+Working directory: /home/youssef/Project/genetic-qc
+Start time: Sun Dec  6 18:09:20 2026
+
+Random number seed: 1796560760
+515625 MB RAM detected; reserving 257812 MB for main workspace.
+2145 people loaded from
+snp_array/results/01_missingness/03_filtering/X_filtered_data.fam.
+2145 people to be merged from
+snp_array/results/01_missingness/03_filtering/Y_filtered_data.fam.
+Of these, 0 are new, while 2145 are present in the base dataset.
+45886 markers loaded from
+snp_array/results/01_missingness/03_filtering/X_filtered_data.bim.
+918 markers to be merged from
+snp_array/results/01_missingness/03_filtering/Y_filtered_data.bim.
+Of these, 918 are new, while 0 are present in the base dataset.
+Performing single-pass merge (2145 people, 46804 variants).
+Merged fileset written to
+snp_array/results/02_sex_check/01_assessment/XY_filtered_merged-merge.bed +
+snp_array/results/02_sex_check/01_assessment/XY_filtered_merged-merge.bim +
+snp_array/results/02_sex_check/01_assessment/XY_filtered_merged-merge.fam .
+46804 variants loaded from .bim file.
+2145 people (1045 males, 1100 females) loaded from .fam.
+Using 1 thread (no multithreaded calculations invoked).
+Before main variant filters, 2145 founders and 0 nonfounders present.
+Calculating allele frequencies... done.
+Warning: 569022 het. haploid genotypes present (see
+snp_array/results/02_sex_check/01_assessment/XY_filtered_merged.hh ); many
+commands treat these as missing.
+Warning: Nonmissing nonmale Y chromosome genotype(s) present; many commands
+treat these as missing.
+Total genotyping rate is 0.994682.
+46804 variants and 2145 people pass filters and QC.
+Note: No phenotypes present.
+--make-bed to
+snp_array/results/02_sex_check/01_assessment/XY_filtered_merged.bed +
+snp_array/results/02_sex_check/01_assessment/XY_filtered_merged.bim +
+snp_array/results/02_sex_check/01_assessment/XY_filtered_merged.fam ... done.
+
+End time: Sun Dec  6 18:09:20 2026

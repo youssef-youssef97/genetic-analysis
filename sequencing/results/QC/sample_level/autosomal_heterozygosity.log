@@ -1,0 +1,29 @@
+PLINK v2.0.0-b.1.4LM 64-bit Intel (7 Nov 2026)
+Options in effect:
+  --extract /home/youssef/Project/genetic-analysis/results/QC/sample_level/autosomal_pruned.prune.in
+  --het
+  --out /home/youssef/Project/genetic-analysis/results/QC/sample_level/autosomal_heterozygosity
+  --pfile /home/youssef/Project/genetic-analysis/data/raw/chromosomes/plink/autosomes/autosomes
+
+Hostname: nrl
+Working directory: /home/youssef/Project/genetic-analysis
+Start time: Tue Nov 10 16:07:03 2026
+
+Random number seed: 1794307023
+515625 MiB RAM detected, ~506254 available; reserving 257812 MiB for main
+workspace.
+Using up to 96 threads (change this with --threads).
+2504 samples (0 females, 0 males, 2504 ambiguous; 2504 founders) loaded from
+/home/youssef/Project/genetic-analysis/data/raw/chromosomes/plink/autosomes/autosomes.psam.
+81271727 variants loaded from
+/home/youssef/Project/genetic-analysis/data/raw/chromosomes/plink/autosomes/autosomes.pvar.
+Note: No phenotype data present.
+--extract: 702439 variants remaining.
+Calculating allele frequencies... done.
+702439 variants remaining after main filters.
+--het: done.
+--het: Results written to
+/home/youssef/Project/genetic-analysis/results/QC/sample_level/autosomal_heterozygosity.het
+.
+
+End time: Tue Nov 10 16:08:04 2026

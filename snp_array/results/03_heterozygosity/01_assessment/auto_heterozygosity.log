@@ -1,0 +1,26 @@
+PLINK v1.90b7.2 64-bit (11 Dec 2023)
+Options in effect:
+  --bfile snp_array/results/01_missingness/03_filtering/auto_filtered_data
+  --extract snp_array/results/03_heterozygosity/02_assessment/auto_pruning.prune.in
+  --het
+  --out snp_array/results/03_heterozygosity/02_assessment/auto_heterozygosity
+
+Hostname: nrl
+Working directory: /home/youssef/Project/genetic-qc
+Start time: Sun Dec  6 23:00:49 2026
+
+Random number seed: 1796578249
+515625 MB RAM detected; reserving 257812 MB for main workspace.
+2086308 variants loaded from .bim file.
+2145 people (1045 males, 1100 females) loaded from .fam.
+--extract: 584027 variants remaining.
+Using 1 thread (no multithreaded calculations invoked).
+Before main variant filters, 2145 founders and 0 nonfounders present.
+Calculating allele frequencies... done.
+Total genotyping rate is 0.997479.
+584027 variants and 2145 people pass filters and QC.
+Note: No phenotypes present.
+--het: 584027 variants scanned, report written to
+snp_array/results/03_heterozygosity/02_assessment/auto_heterozygosity.het .
+
+End time: Sun Dec  6 23:00:51 2026

@@ -1,0 +1,35 @@
+PLINK v2.0.0-b.1.4LM 64-bit Intel (7 Nov 2026)
+Options in effect:
+  --indep-pairwise 200 50 0.1
+  --maf 0.01
+  --max-alleles 2
+  --out /home/youssef/Project/genetic-analysis/results/QC/sample_level/autosomal_pruned
+  --pfile /home/youssef/Project/genetic-analysis/data/raw/chromosomes/plink/autosomes/autosomes
+  --snps-only just-acgt
+
+Hostname: nrl
+Working directory: /home/youssef/Project/genetic-analysis
+Start time: Tue Nov 10 16:05:50 2026
+
+Random number seed: 1794306950
+515625 MiB RAM detected, ~506374 available; reserving 257812 MiB for main
+workspace.
+Using up to 96 threads (change this with --threads).
+2504 samples (0 females, 0 males, 2504 ambiguous; 2504 founders) loaded from
+/home/youssef/Project/genetic-analysis/data/raw/chromosomes/plink/autosomes/autosomes.psam.
+81271727 variants in
+/home/youssef/Project/genetic-analysis/data/raw/chromosomes/plink/autosomes/autosomes.pvar;
+3453386 excluded by --max-alleles + --snps-only, 77818341 remaining.
+Note: No phenotype data present.
+Calculating allele frequencies... done.
+65760992 variants removed due to allele frequency threshold(s)
+(--maf/--max-maf/--mac/--max-mac).
+12057349 variants remaining after main filters.
+--indep-pairwise (13 compute threads): 11354910/12057349 variants removed.
+Variant lists written to
+/home/youssef/Project/genetic-analysis/results/QC/sample_level/autosomal_pruned.prune.in
+and
+/home/youssef/Project/genetic-analysis/results/QC/sample_level/autosomal_pruned.prune.out
+.
+
+End time: Tue Nov 10 16:07:03 2026

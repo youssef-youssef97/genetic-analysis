@@ -1,0 +1,28 @@
+PLINK v1.90b7.2 64-bit (11 Dec 2023)
+Options in effect:
+  --allow-extra-chr
+  --bfile snp_array/results/01_missingness/03_filtering/X_filtered_data
+  --missing
+  --out snp_array/results/01_missingness/04_re_assessment/X_missingness
+
+Hostname: nrl
+Working directory: /home/youssef/Project/genetic-qc
+Start time: Sun Dec  6 17:59:59 2026
+
+Random number seed: 1796560199
+515625 MB RAM detected; reserving 257812 MB for main workspace.
+45886 variants loaded from .bim file.
+2145 people (1045 males, 1100 females) loaded from .fam.
+Using 1 thread (no multithreaded calculations invoked).
+Before main variant filters, 2145 founders and 0 nonfounders present.
+Calculating allele frequencies... done.
+Warning: 423827 het. haploid genotypes present (see
+snp_array/results/01_missingness/04_re_assessment/X_missingness.hh ); many
+commands treat these as missing.
+Total genotyping rate is 0.99478.
+--missing: Sample missing data report written to
+snp_array/results/01_missingness/04_re_assessment/X_missingness.imiss, and
+variant-based missing data report written to
+snp_array/results/01_missingness/04_re_assessment/X_missingness.lmiss.
+
+End time: Sun Dec  6 17:59:59 2026

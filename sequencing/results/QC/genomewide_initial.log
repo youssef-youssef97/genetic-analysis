@@ -1,0 +1,38 @@
+PLINK v2.0.0-b.1.4LM 64-bit Intel (7 Nov 2026)
+Options in effect:
+  --freq
+  --hardy
+  --het
+  --missing
+  --out results/QC/genomewide_initial
+  --pfile data/raw/chromosomes/plink/autosomes/autosomes
+
+Hostname: nrl
+Working directory: /home/youssef/Project/genetic-analysis
+Start time: Tue Nov 10 14:01:32 2026
+
+Random number seed: 1794299492
+515625 MiB RAM detected, ~505255 available; reserving 257812 MiB for main
+workspace.
+Using up to 96 threads (change this with --threads).
+2504 samples (0 females, 0 males, 2504 ambiguous; 2504 founders) loaded from
+data/raw/chromosomes/plink/autosomes/autosomes.psam.
+81271727 variants loaded from
+data/raw/chromosomes/plink/autosomes/autosomes.pvar.
+Note: No phenotype data present.
+Calculating allele frequencies... done.
+Calculating sample missingness rates... done.
+--freq: Allele frequencies (founders only) written to
+results/QC/genomewide_initial.afreq .
+--missing: Sample missing data report written to
+results/QC/genomewide_initial.smiss .
+--missing: Variant missing data report written to
+results/QC/genomewide_initial.vmiss .
+--hardy: Autosomal Hardy-Weinberg report (founders only) written to
+results/QC/genomewide_initial.hardy .
+--het: done.
+Warning: 253987 variants skipped because they were monomorphic. You may want to
+use --read-freq to provide more accurate allele frequency estimates.
+--het: Results written to results/QC/genomewide_initial.het .
+
+End time: Tue Nov 10 14:04:35 2026

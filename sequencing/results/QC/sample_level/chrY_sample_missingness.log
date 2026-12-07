@@ -1,0 +1,25 @@
+PLINK v2.0.0-b.1.4LM 64-bit Intel (7 Nov 2026)
+Options in effect:
+  --missing sample-only
+  --out /home/youssef/Project/genetic-analysis/results/QC/sample_level/chrY_sample_missingness
+  --pfile /home/youssef/Project/genetic-analysis/data/raw/chromosomes/plink/chrY
+
+Hostname: nrl
+Working directory: /home/youssef/Project/genetic-analysis
+Start time: Tue Nov 10 16:12:16 2026
+
+Random number seed: 1794307336
+515625 MiB RAM detected, ~506054 available; reserving 257812 MiB for main
+workspace.
+Using up to 96 threads (change this with --threads).
+1233 samples (0 females, 1233 males; 1233 founders) loaded from
+/home/youssef/Project/genetic-analysis/data/raw/chromosomes/plink/chrY.psam.
+62042 variants loaded from
+/home/youssef/Project/genetic-analysis/data/raw/chromosomes/plink/chrY.pvar.
+Note: No phenotype data present.
+Calculating sample missingness rates... done.
+--missing: Sample missing data report written to
+/home/youssef/Project/genetic-analysis/results/QC/sample_level/chrY_sample_missingness.smiss
+.
+
+End time: Tue Nov 10 16:12:17 2026
