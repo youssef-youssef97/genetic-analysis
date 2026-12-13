@@ -20,6 +20,7 @@ df_y = pd.read_csv(f"{input_dir}/Y_genotypes.raw", sep=r"\s+")
 x_snp_cols = df_x.columns[6:]
 x_genotypes = df_x[x_snp_cols].apply(pd.to_numeric, errors="coerce")
 
+
 x_called = x_genotypes.notna()
 x_homozygous = x_genotypes.isin([0, 2])
 
