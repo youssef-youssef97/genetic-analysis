@@ -9,10 +9,10 @@ mkdir -p "$output"
 
 
 # Step 1: LD pruning
-"$PLINK" \
-  --bfile "$input" \
-  --indep-pairwise 50 5 0.2 \
-  --out "$output/auto_pruning"
+# "$PLINK" \
+#   --bfile "$input" \
+#   --indep-pairwise 50 5 0.2 \
+#   --out "$output/auto_pruning"
 
 
 # Step 2: Heterozygosity assessment using LD-pruned SNPs
@@ -21,3 +21,5 @@ mkdir -p "$output"
   --extract "$output/auto_pruning.prune.in" \
   --het \
   --out "$output/auto_heterozygosity"
+
+

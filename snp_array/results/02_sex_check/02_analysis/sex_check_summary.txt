@@ -23,18 +23,18 @@ Name: X_HOM_RATE, dtype: float64
 Y Call Rate Statistics
 ======================
 count    2145.000000
-mean        0.482213
-std         0.495654
-min         0.000000
-10%         0.000000
-25%         0.000000
-50%         0.000000
+mean        0.576450
+std         0.404175
+min         0.156863
+10%         0.177560
+25%         0.179739
+50%         0.244009
 75%         0.994553
 90%         0.997821
 max         1.000000
 Name: Y_CALL_RATE, dtype: float64
 
-Classification by Original Recorded Sex
+Classification vs Original Recorded Sex
 ========================================
 CLASSIFICATION  Ambiguous    XX    XY
 SEX                                  

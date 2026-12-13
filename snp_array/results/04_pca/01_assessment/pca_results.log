@@ -1,0 +1,28 @@
+PLINK v1.90b7.2 64-bit (11 Dec 2023)
+Options in effect:
+  --bfile snp_array/results/01_missingness/03_filtering/auto_filtered_data
+  --extract snp_array/results/04_pca/01_assessment/auto_pruning.prune.in
+  --out snp_array/results/04_pca/01_assessment/pca_results
+  --pca 20
+
+Hostname: nrl
+Working directory: /home/youssef/Project/genetic-qc
+Start time: Sun Dec 13 18:26:31 2026
+
+Random number seed: 1797166591
+515625 MB RAM detected; reserving 257812 MB for main workspace.
+2086308 variants loaded from .bim file.
+2145 people (1045 males, 1100 females) loaded from .fam.
+--extract: 584027 variants remaining.
+Using up to 95 threads (change this with --threads).
+Before main variant filters, 2145 founders and 0 nonfounders present.
+Calculating allele frequencies... done.
+Total genotyping rate is 0.997479.
+584027 variants and 2145 people pass filters and QC.
+Note: No phenotypes present.
+Relationship matrix calculation complete.
+--pca: Results saved to
+snp_array/results/04_pca/01_assessment/pca_results.eigenval and
+snp_array/results/04_pca/01_assessment/pca_results.eigenvec .
+
+End time: Sun Dec 13 18:30:07 2026

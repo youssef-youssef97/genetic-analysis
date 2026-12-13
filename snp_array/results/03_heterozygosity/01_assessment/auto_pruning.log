@@ -2,13 +2,13 @@ PLINK v1.90b7.2 64-bit (11 Dec 2023)
 Options in effect:
   --bfile snp_array/results/01_missingness/03_filtering/auto_filtered_data
   --indep-pairwise 50 5 0.2
-  --out snp_array/results/03_heterozygosity/02_assessment/auto_pruning
+  --out snp_array/results/03_heterozygosity/01_assessment/auto_pruning
 
 Hostname: nrl
 Working directory: /home/youssef/Project/genetic-qc
-Start time: Sun Dec  6 23:00:42 2026
+Start time: Sun Dec 13 18:19:04 2026
 
-Random number seed: 1796578242
+Random number seed: 1797166144
 515625 MB RAM detected; reserving 257812 MB for main workspace.
 2086308 variants loaded from .bim file.
 2145 people (1045 males, 1100 females) loaded from .fam.
@@ -42,7 +42,7 @@ Pruned 21075 variants from chromosome 21, leaving 8186.
 Pruned 22844 variants from chromosome 22, leaving 8362.
 Pruning complete.  1502281 of 2086308 variants removed.
 Marker lists written to
-snp_array/results/03_heterozygosity/02_assessment/auto_pruning.prune.in and
-snp_array/results/03_heterozygosity/02_assessment/auto_pruning.prune.out .
+snp_array/results/03_heterozygosity/01_assessment/auto_pruning.prune.in and
+snp_array/results/03_heterozygosity/01_assessment/auto_pruning.prune.out .
 
-End time: Sun Dec  6 23:00:49 2026
+End time: Sun Dec 13 18:19:10 2026

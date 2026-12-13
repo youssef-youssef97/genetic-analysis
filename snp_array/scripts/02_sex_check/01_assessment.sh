@@ -33,3 +33,10 @@ mkdir -p "$output"
          --chr X \
          --recode A \
          --out "$output/X_genotypes"
+         
+# 5. Export non-PAR Y genotypes
+"$PLINK" --bfile "$output/XY_filtered_merged" \
+         --allow-extra-chr \
+         --chr 24 \
+         --recode A \
+         --out "$output/Y_genotypes"

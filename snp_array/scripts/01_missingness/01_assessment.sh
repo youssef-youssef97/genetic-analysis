@@ -31,3 +31,4 @@ mkdir -p "$output"
          --chr 24 \
          --missing \
          --out "$output/Y_missingness"
+         

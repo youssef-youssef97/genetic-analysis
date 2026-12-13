@@ -8,9 +8,9 @@ Options in effect:
 
 Hostname: nrl
 Working directory: /home/youssef/Project/genetic-qc
-Start time: Sun Dec  6 18:09:20 2026
+Start time: Sun Dec 13 14:43:52 2026
 
-Random number seed: 1796560760
+Random number seed: 1797153232
 515625 MB RAM detected; reserving 257812 MB for main workspace.
 2145 people loaded from
 snp_array/results/01_missingness/03_filtering/X_filtered_data.fam.
@@ -45,4 +45,4 @@ snp_array/results/02_sex_check/01_assessment/XY_filtered_merged.bed +
 snp_array/results/02_sex_check/01_assessment/XY_filtered_merged.bim +
 snp_array/results/02_sex_check/01_assessment/XY_filtered_merged.fam ... done.
 
-End time: Sun Dec  6 18:09:20 2026
+End time: Sun Dec 13 14:43:53 2026

@@ -1,0 +1,146 @@
+[33m9b71184[m Organizing the Directories
+ .gitignore                                                                           |   41 [32m+[m[31m-[m
+ snp_array/data/processed/matched/matched_samples.txt                                 | 2145 [31m-------------------------------------------[m
+ snp_array/data/processed/sex_check/update_sex.txt                                    | 2145 [31m-------------------------------------------[m
+ snp_array/{data/processed/sex_check/keep_samples.txt => metadata/matched_ids.txt}    | 1057 [32m+++++++++++++++++++++[m
+ snp_array/metadata/sex_update.txt                                                    | 3202 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ snp_array/results/01_missingness/02_analysis/X_samples_CALL_RATE_boxplot.png         |  Bin [31m0[m -> [32m13649[m bytes
+ snp_array/results/01_missingness/02_analysis/X_samples_CALL_RATE_histogram.png       |  Bin [31m0[m -> [32m16137[m bytes
+ snp_array/results/01_missingness/02_analysis/X_samples_F_MISS_boxplot.png            |  Bin [31m0[m -> [32m11841[m bytes
+ snp_array/results/01_missingness/02_analysis/X_samples_F_MISS_histogram.png          |  Bin [31m0[m -> [32m14347[m bytes
+ snp_array/results/01_missingness/02_analysis/X_snps_CALL_RATE_boxplot.png            |  Bin [31m0[m -> [32m13069[m bytes
+ snp_array/results/01_missingness/02_analysis/X_snps_CALL_RATE_histogram.png          |  Bin [31m0[m -> [32m17127[m bytes
+ snp_array/results/01_missingness/02_analysis/X_snps_F_MISS_boxplot.png               |  Bin [31m0[m -> [32m11716[m bytes
+ snp_array/results/01_missingness/02_analysis/X_snps_F_MISS_histogram.png             |  Bin [31m0[m -> [32m15793[m bytes
+ snp_array/results/01_missingness/02_analysis/Y_samples_CALL_RATE_boxplot.png         |  Bin [31m0[m -> [32m13914[m bytes
+ snp_array/results/01_missingness/02_analysis/Y_samples_CALL_RATE_histogram.png       |  Bin [31m0[m -> [32m17798[m bytes
+ snp_array/results/01_missingness/02_analysis/Y_samples_F_MISS_boxplot.png            |  Bin [31m0[m -> [32m12732[m bytes
+ snp_array/results/01_missingness/02_analysis/Y_samples_F_MISS_histogram.png          |  Bin [31m0[m -> [32m16609[m bytes
+ snp_array/results/01_missingness/02_analysis/Y_snps_CALL_RATE_boxplot.png            |  Bin [31m0[m -> [32m12757[m bytes
+ snp_array/results/01_missingness/02_analysis/Y_snps_CALL_RATE_histogram.png          |  Bin [31m0[m -> [32m15550[m bytes
+ snp_array/results/01_missingness/02_analysis/Y_snps_F_MISS_boxplot.png               |  Bin [31m0[m -> [32m11373[m bytes
+ snp_array/results/01_missingness/02_analysis/Y_snps_F_MISS_histogram.png             |  Bin [31m0[m -> [32m14197[m bytes
+ snp_array/results/01_missingness/02_analysis/auto_samples_CALL_RATE_boxplot.png      |  Bin [31m0[m -> [32m14098[m bytes
+ snp_array/results/01_missingness/02_analysis/auto_samples_CALL_RATE_histogram.png    |  Bin [31m0[m -> [32m18303[m bytes
+ snp_array/results/01_missingness/02_analysis/auto_samples_F_MISS_boxplot.png         |  Bin [31m0[m -> [32m11778[m bytes
+ snp_array/results/01_missingness/02_analysis/auto_samples_F_MISS_histogram.png       |  Bin [31m0[m -> [32m15956[m bytes
+ snp_array/results/01_missingness/02_analysis/auto_snps_CALL_RATE_boxplot.png         |  Bin [31m0[m -> [32m12417[m bytes
+ snp_array/results/01_missingness/02_analysis/auto_snps_CALL_RATE_histogram.png       |  Bin [31m0[m -> [32m18415[m bytes
+ snp_array/results/01_missingness/02_analysis/auto_snps_F_MISS_boxplot.png            |  Bin [31m0[m -> [32m11071[m bytes
+ snp_array/results/01_missingness/02_analysis/auto_snps_F_MISS_histogram.png          |  Bin [31m0[m -> [32m17115[m bytes
+ snp_array/results/01_missingness/02_analysis/missingness_summary.txt                 |  228 [32m+++++[m
+ snp_array/results/01_missingness/05_re_analysis/X_samples_CALL_RATE_boxplot.png      |  Bin [31m0[m -> [32m13872[m bytes
+ snp_array/results/01_missingness/05_re_analysis/X_samples_CALL_RATE_histogram.png    |  Bin [31m0[m -> [32m16441[m bytes
+ snp_array/results/01_missingness/05_re_analysis/X_samples_F_MISS_boxplot.png         |  Bin [31m0[m -> [32m12001[m bytes
+ snp_array/results/01_missingness/05_re_analysis/X_samples_F_MISS_histogram.png       |  Bin [31m0[m -> [32m14534[m bytes
+ snp_array/results/01_missingness/05_re_analysis/X_snps_CALL_RATE_boxplot.png         |  Bin [31m0[m -> [32m13841[m bytes
+ snp_array/results/01_missingness/05_re_analysis/X_snps_CALL_RATE_histogram.png       |  Bin [31m0[m -> [32m16854[m bytes
+ snp_array/results/01_missingness/05_re_analysis/X_snps_F_MISS_boxplot.png            |  Bin [31m0[m -> [32m11291[m bytes
+ snp_array/results/01_missingness/05_re_analysis/X_snps_F_MISS_histogram.png          |  Bin [31m0[m -> [32m14277[m bytes
+ snp_array/results/01_missingness/05_re_analysis/Y_samples_CALL_RATE_boxplot.png      |  Bin [31m0[m -> [32m11926[m bytes
+ snp_array/results/01_missingness/05_re_analysis/Y_samples_CALL_RATE_histogram.png    |  Bin [31m0[m -> [32m15943[m bytes
+ snp_array/results/01_missingness/05_re_analysis/Y_samples_F_MISS_boxplot.png         |  Bin [31m0[m -> [32m10648[m bytes
+ snp_array/results/01_missingness/05_re_analysis/Y_samples_F_MISS_histogram.png       |  Bin [31m0[m -> [32m14710[m bytes
+ snp_array/results/01_missingness/05_re_analysis/Y_snps_CALL_RATE_boxplot.png         |  Bin [31m0[m -> [32m14122[m bytes
+ snp_array/results/01_missingness/05_re_analysis/Y_snps_CALL_RATE_histogram.png       |  Bin [31m0[m -> [32m16622[m bytes
+ snp_array/results/01_missingness/05_re_analysis/Y_snps_F_MISS_boxplot.png            |  Bin [31m0[m -> [32m11542[m bytes
+ snp_array/results/01_missingness/05_re_analysis/Y_snps_F_MISS_histogram.png          |  Bin [31m0[m -> [32m14030[m bytes
+ snp_array/results/01_missingness/05_re_analysis/auto_samples_CALL_RATE_boxplot.png   |  Bin [31m0[m -> [32m15057[m bytes
+ snp_array/results/01_missingness/05_re_analysis/auto_samples_CALL_RATE_histogram.png |  Bin [31m0[m -> [32m17766[m bytes
+ snp_array/results/01_missingness/05_re_analysis/auto_samples_F_MISS_boxplot.png      |  Bin [31m0[m -> [32m12448[m bytes
+ snp_array/results/01_missingness/05_re_analysis/auto_samples_F_MISS_histogram.png    |  Bin [31m0[m -> [32m15100[m bytes
+ snp_array/results/01_missingness/05_re_analysis/auto_snps_CALL_RATE_boxplot.png      |  Bin [31m0[m -> [32m12107[m bytes
+ snp_array/results/01_missingness/05_re_analysis/auto_snps_CALL_RATE_histogram.png    |  Bin [31m0[m -> [32m17565[m bytes
+ snp_array/results/01_missingness/05_re_analysis/auto_snps_F_MISS_boxplot.png         |  Bin [31m0[m -> [32m9455[m bytes
+ snp_array/results/01_missingness/05_re_analysis/auto_snps_F_MISS_histogram.png       |  Bin [31m0[m -> [32m15022[m bytes
+ snp_array/results/01_missingness/05_re_analysis/missingness_summary.txt              |  228 [32m+++++[m
+ snp_array/results/02_sex_check/02_analysis/ambiguous_individuals.csv                 |   21 [32m+[m
+ snp_array/results/02_sex_check/02_analysis/sex_check_summary.txt                     |   42 [32m+[m
+ snp_array/results/02_sex_check/02_analysis/sex_classification_scatter.png            |  Bin [31m0[m -> [32m102288[m bytes
+ snp_array/results/02_sex_check/03_filtering/ambiguous_sex_update.txt                 |   20 [32m+[m
+ snp_array/results/03_heterozygosity/02_analysis/F_distribution.png                   |  Bin [31m0[m -> [32m156522[m bytes
+ snp_array/results/03_heterozygosity/02_analysis/HET_distribution.png                 |  Bin [31m0[m -> [32m150834[m bytes
+ snp_array/results/03_heterozygosity/02_analysis/heterozygosity_summary.txt           |  476 [32m++++++++++[m
+ snp_array/results/PCA/PCA_population.png                                             |  Bin [31m612317[m -> [32m0[m bytes
+ snp_array/results/PCA/PCA_superpopulation.png                                        |  Bin [31m425450[m -> [32m0[m bytes
+ snp_array/results/QC/HWE/HWE_summary.tsv                                             |   25 [31m-[m
+ snp_array/results/QC/HWE/population/ACB.keep                                         |   97 [31m--[m
+ snp_array/results/QC/HWE/population/ASW.keep                                         |   68 [31m--[m
+ snp_array/results/QC/HWE/population/CDX.keep                                         |   91 [31m--[m
+ snp_array/results/QC/HWE/population/CEU.keep                                         |  178 [31m----[m
+ snp_array/results/QC/HWE/population/CHB.keep                                         |  103 [31m---[m
+ snp_array/results/QC/HWE/population/CHS.keep                                         |  151 [31m---[m
+ snp_array/results/QC/HWE/population/CLM.keep                                         |  104 [31m---[m
+ snp_array/results/QC/HWE/population/FIN.keep                                         |   96 [31m--[m
+ snp_array/results/QC/HWE/population/GBR.keep                                         |   91 [31m--[m
+ snp_array/results/QC/HWE/population/GIH.keep                                         |  103 [31m---[m
+ snp_array/results/QC/HWE/population/IBS.keep                                         |  150 [31m---[m
+ snp_array/results/QC/HWE/population/JPT.keep                                         |  104 [31m---[m
+ snp_array/results/QC/HWE/population/KHV.keep                                         |  119 [31m---[m
+ snp_array/results/QC/HWE/population/LWK.keep                                         |   99 [31m--[m
+ snp_array/results/QC/HWE/population/MXL.keep                                         |   96 [31m--[m
+ snp_array/results/QC/HWE/population/PEL.keep                                         |  105 [31m---[m
+ snp_array/results/QC/HWE/population/PUR.keep                                         |  105 [31m---[m
+ snp_array/results/QC/HWE/population/TSI.keep                                         |  107 [31m---[m
+ snp_array/results/QC/HWE/population/YRI.keep                                         |  178 [31m----[m
+ snp_array/results/QC/HWE/superpopulation/AFR.keep                                    |  442 [31m---------[m
+ snp_array/results/QC/HWE/superpopulation/AMR.keep                                    |  410 [31m---------[m
+ snp_array/results/QC/HWE/superpopulation/EAS.keep                                    |  568 [31m------------[m
+ snp_array/results/QC/HWE/superpopulation/EUR.keep                                    |  622 [31m-------------[m
+ snp_array/results/QC/HWE/superpopulation/SAS.keep                                    |  103 [31m---[m
+ snp_array/results/QC/SexCheck/problem_samples.csv                                    |   15 [31m-[m
+ snp_array/results/QC/initial/missing_metadata_samples.csv                            |  174 [31m----[m
+ snp_array/results/QC/qc_plots/01_maf_distribution.png                                |  Bin [31m69908[m -> [32m0[m bytes
+ snp_array/results/QC/qc_plots/02_hwe_distribution.png                                |  Bin [31m92360[m -> [32m0[m bytes
+ snp_array/results/QC/qc_plots/03_missingness.png                                     |  Bin [31m134267[m -> [32m0[m bytes
+ snp_array/results/QC/qc_plots/04_heterozygosity.png                                  |  Bin [31m280344[m -> [32m0[m bytes
+ snp_array/results/QC/qc_summary.txt                                                  |  114 [31m---[m
+ snp_array/results/Relatedness/full_kinship_heatmap_expanded.png                      |  Bin [31m7593897[m -> [32m0[m bytes
+ snp_array/results/Relatedness/kinship_distribution.png                               |  Bin [31m142276[m -> [32m0[m bytes
+ snp_array/results/Relatedness/related_pairs_heatmap.png                              |  Bin [31m355815[m -> [32m0[m bytes
+ snp_array/results/Relatedness/top_20_related_pairs.png                               |  Bin [31m213716[m -> [32m0[m bytes
+ snp_array/results/Relatedness/top_related_pairs.csv                                  |   21 [31m-[m
+ snp_array/scripts/00_sample_matching.sh                                              |   26 [32m+[m
+ snp_array/scripts/01_missingness/01_assessment.sh                                    |   33 [32m+[m
+ snp_array/scripts/01_missingness/02_analysis.py                                      |   80 [32m++[m
+ snp_array/scripts/01_missingness/03_filtering.sh                                     |   36 [32m+[m
+ snp_array/scripts/01_missingness/04_re_assessment.sh                                 |   25 [32m+[m
+ snp_array/scripts/01_missingness/05_re_analysis.py                                   |   80 [32m++[m
+ snp_array/scripts/02_sex_check/01_assessment.sh                                      |   35 [32m+[m
+ snp_array/scripts/02_sex_check/02_analysis.py                                        |  160 [32m++++[m
+ snp_array/scripts/02_sex_check/03_filtering.sh                                       |   16 [32m+[m
+ snp_array/scripts/03_heterozygosity/01_assessment.sh                                 |   23 [32m+[m
+ snp_array/scripts/03_heterozygosity/02_analysis.py                                   |   72 [32m++[m
+ snp_array/scripts/03_heterozygosity/03_filtering.sh                                  |    0
+ snp_array/scripts/03_heterozygosity/03_post_analysis.py                              |   40 [32m+[m
+ snp_array/scripts/04_relatedness/01_assessment.sh                                    |    0
+ snp_array/scripts/04_relatedness/02_analysis.py                                      |    0
+ snp_array/scripts/04_relatedness/03_filtering.sh                                     |    0
+ snp_array/scripts/05_ancestry/01_assessment.sh                                       |    0
+ snp_array/scripts/05_ancestry/02_analysis.py                                         |    0
+ snp_array/scripts/05_ancestry/03_filtering.sh                                        |    0
+ snp_array/scripts/06_maf/01_assessment.sh                                            |    0
+ snp_array/scripts/06_maf/02_analysis.py                                              |    0
+ snp_array/scripts/06_maf/03_filtering.sh                                             |    0
+ snp_array/scripts/07_hwe/01_assessment.sh                                            |    0
+ snp_array/scripts/07_hwe/02_analysis.py                                              |    0
+ snp_array/scripts/07_hwe/03_filtering.sh                                             |    0
+ snp_array/scripts/PCA/00_ld_pruning.sh                                               |   12 [31m-[m
+ snp_array/scripts/PCA/01_pca.sh                                                      |   11 [31m-[m
+ snp_array/scripts/PCA/02_plot_pca.py                                                 |   62 [31m--[m
+ snp_array/scripts/PCA/03_plot_pca_population.py                                      |   67 [31m--[m
+ snp_array/scripts/QC/00_initial_qc.sh                                                |   38 [31m-[m
+ snp_array/scripts/QC/01_analyze_qc.py                                                |  352 [31m-------[m
+ snp_array/scripts/QC/02_validate_metadata.py                                         |  186 [31m----[m
+ snp_array/scripts/QC/03_prepare_matched_metadata.py                                  |   49 [31m-[m
+ snp_array/scripts/QC/04_hwe_by_population.py                                         |  173 [31m----[m
+ snp_array/scripts/QC/05_match_sex_metadata.py                                        |   54 [31m--[m
+ snp_array/scripts/QC/06_prepare_matched_sex_metadata.sh                              |   18 [31m-[m
+ snp_array/scripts/QC/07_sex_check_initial.sh                                         |   12 [31m-[m
+ snp_array/scripts/QC/08_analyze_F_yrate.py                                           |   16 [31m-[m
+ snp_array/scripts/QC/09_sex_check_Final.sh                                           |   15 [31m-[m
+ snp_array/scripts/QC/10_analyze_sex_outliers.py                                      |   19 [31m-[m
+ snp_array/scripts/Relatedness/00_king_relatedness.sh                                 |   18 [31m-[m
+ snp_array/scripts/Relatedness/01_summarize_relatedness.py                            |   31 [31m-[m
+ snp_array/scripts/Relatedness/02_plot_relatedness.py                                 |  364 [31m--------[m
+ 144 files changed, 5939 insertions(+), 10428 deletions(-)
